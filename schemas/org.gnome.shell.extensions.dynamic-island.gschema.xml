@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.dynamic-island" path="/org/gnome/shell/extensions/dynamic-island/">
+    <key name="theme" type="s"><default>'gurun'</default></key>
+    <key name="size" type="i"><default>100</default><range min="15" max="140"/></key>
+    <key name="peek-seconds" type="i"><default>9</default><range min="0" max="120"/></key>
+    <key name="water-minutes" type="i"><default>45</default><range min="0" max="180"/></key>
+    <key name="dune-fx" type="s"><default>'heboh'</default></key>
+    <key name="auto-events" type="b"><default>true</default></key>
+    <key name="particles" type="b"><default>true</default></key>
+    <key name="quotes" type="b"><default>true</default></key>
+    <key name="weather" type="b"><default>true</default></key>
+    <key name="sounds" type="b"><default>true</default></key>
+  </schema>
+</schemalist>

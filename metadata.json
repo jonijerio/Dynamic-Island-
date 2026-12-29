@@ -1,0 +1,7 @@
+{
+  "uuid": "dynamic-island@joni",
+  "name": "Dynamic Island — Dune Edition",
+  "description": "Dynamic Island bertema penuh Dune (Arrakis) di panel atas dengan animasi Shai-Hulud, Muad'Dib, Ornithopter, Thumper, dan Spice Melange",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.dynamic-island"
+}

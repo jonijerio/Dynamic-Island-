@@ -1,0 +1,721 @@
+/* === Dynamic Island — iPhone Liquid Glass Bubble + Full Dune Edition === */
+
+/* --- Wadah utama (poni / pill seperti awal, gaya gelembung kaca iPhone) --- */
+.dynamic-island {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(56, 38, 22, 0.76);
+    background-gradient-end: rgba(20, 13, 8, 0.86);
+    color: #fff3d6;
+    border: 1px solid rgba(255, 226, 178, 0.42);
+    border-radius: 999px;
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.48);
+}
+.dynamic-island:hover {
+    border-color: rgba(255, 210, 135, 0.65);
+    box-shadow: 0 10px 30px rgba(232, 156, 56, 0.30);
+}
+.dynamic-island.expanded {
+    border-radius: 32px;
+    box-shadow: 0 16px 42px rgba(0, 0, 0, 0.58);
+}
+.dynamic-island.spice-glow {
+    border-color: rgba(255, 200, 70, 0.88);
+    box-shadow: 0 0 24px rgba(255, 183, 3, 0.48);
+}
+.dynamic-island.low {
+    border-color: rgba(255, 95, 70, 0.88);
+    box-shadow: 0 0 24px rgba(224, 69, 43, 0.52);
+}
+.dynamic-island:focus {
+    box-shadow: inset 0 0 0 2px rgba(255, 232, 188, 0.72);
+}
+
+/* --- Lapisan pantulan kaca (Liquid Glass specular sheen & rim) --- */
+.di-glass-rim {
+    border: 1px solid rgba(255, 245, 225, 0.16);
+    border-radius: 999px;
+    margin: 1px;
+}
+.di-glass-rim.expanded {
+    border-radius: 31px;
+}
+.di-glass-sheen {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 255, 255, 0.24);
+    background-gradient-end: rgba(255, 255, 255, 0.0);
+    border-radius: 999px;
+    height: 10px;
+    margin: 1px 12px 0 12px;
+}
+.di-glass-sheen.expanded {
+    background-gradient-start: rgba(255, 255, 255, 0.18);
+    background-gradient-end: rgba(255, 255, 255, 0.0);
+    border-radius: 26px;
+    height: 36px;
+    margin: 1px 18px 0 18px;
+}
+.di-glass-caustic {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 200, 120, 0.0);
+    background-gradient-end: rgba(255, 200, 120, 0.15);
+    border-radius: 999px;
+    height: 8px;
+    margin: 0 14px 1px 14px;
+}
+.di-glass-caustic.expanded {
+    height: 20px;
+    border-radius: 24px;
+    margin: 0 22px 1px 22px;
+}
+
+/* --- Aksen poni iPhone saat idle (lensa kaca & titik status Dune) --- */
+.di-idle-dots {
+    spacing: 8px;
+}
+.di-lens {
+    width: 11px;
+    height: 11px;
+    border-radius: 6px;
+    background-gradient-direction: radial;
+    background-gradient-start: rgba(70, 95, 130, 0.65);
+    background-gradient-end: rgba(10, 14, 22, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+}
+.di-status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 3px;
+    background-color: #ffb703;
+    box-shadow: 0 0 6px rgba(255, 183, 3, 0.85);
+}
+
+/* --- Layout & tipografi --- */
+.di-row { spacing: 8px; }
+.di-column { spacing: 10px; }
+.di-big-pad {
+    padding: 14px 16px 10px 16px;
+    spacing: 10px;
+}
+.di-title {
+    font-weight: bold;
+    font-size: 14px;
+    max-width: 220px;
+}
+.di-dim {
+    color: #dfc399;
+    font-size: 12px;
+    max-width: 220px;
+}
+.di-mini {
+    color: #d6b685;
+    font-size: 11px;
+}
+.di-timer-big {
+    font-weight: bold;
+    font-size: 20px;
+    color: #ffd066;
+}
+
+/* --- Kartu gelembung kaca (media card, tab capsule, bottom dock) --- */
+.di-glass-card {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 245, 225, 0.14);
+    background-gradient-end: rgba(255, 235, 200, 0.05);
+    border: 1px solid rgba(255, 238, 205, 0.24);
+    border-radius: 22px;
+    padding: 10px 12px;
+    spacing: 8px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.26);
+}
+.di-tabs-wrap {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 255, 255, 0.12);
+    background-gradient-end: rgba(0, 0, 0, 0.20);
+    border: 1px solid rgba(255, 238, 205, 0.22);
+    border-radius: 999px;
+    padding: 3px;
+    spacing: 4px;
+}
+.di-bottom-bar {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 245, 225, 0.13);
+    background-gradient-end: rgba(0, 0, 0, 0.22);
+    border: 1px solid rgba(255, 238, 205, 0.24);
+    border-radius: 999px;
+    padding: 5px 6px;
+    spacing: 6px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+.di-home-bar-btn {
+    padding: 3px 20px 1px 20px;
+}
+.di-home-bar {
+    width: 44px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: rgba(255, 248, 232, 0.42);
+}
+.di-home-bar-btn:hover .di-home-bar {
+    background-color: rgba(255, 248, 232, 0.78);
+}
+
+/* --- Tombol gelembung kaca (bubble buttons) --- */
+.di-button {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 245, 225, 0.18);
+    background-gradient-end: rgba(255, 220, 165, 0.06);
+    border: 1px solid rgba(255, 236, 200, 0.28);
+    border-radius: 999px;
+    padding: 5px 11px;
+    font-size: 12px;
+    color: #fff3d6;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+.di-button:hover,
+.di-button:focus {
+    background-gradient-start: rgba(255, 215, 130, 0.34);
+    background-gradient-end: rgba(232, 156, 56, 0.16);
+    border-color: rgba(255, 222, 155, 0.56);
+}
+.di-tab-btn {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    padding: 5px 13px;
+    font-size: 12px;
+    color: #e6cca0;
+}
+.di-tab-btn:hover,
+.di-tab-btn:focus {
+    background-color: rgba(255, 255, 255, 0.10);
+    color: #fff6e0;
+}
+.di-tab-btn.di-tab-active,
+.di-bottom-btn.di-tab-active,
+.di-tab-active {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 205, 105, 0.52);
+    background-gradient-end: rgba(196, 122, 32, 0.34);
+    border: 1px solid rgba(255, 226, 160, 0.68);
+    color: #fffaf0;
+    font-weight: bold;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.di-bubble-icon-btn {
+    background-gradient-direction: radial;
+    background-gradient-start: rgba(255, 245, 225, 0.22);
+    background-gradient-end: rgba(255, 220, 160, 0.08);
+    border: 1px solid rgba(255, 236, 200, 0.32);
+    border-radius: 999px;
+    padding: 8px;
+    color: #fff5e0;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+.di-bubble-icon-btn:hover,
+.di-bubble-icon-btn:focus {
+    background-gradient-start: rgba(255, 215, 130, 0.40);
+    background-gradient-end: rgba(232, 156, 56, 0.18);
+    border-color: rgba(255, 230, 175, 0.65);
+}
+.di-bubble-play {
+    background-gradient-direction: radial;
+    background-gradient-start: rgba(255, 205, 100, 0.48);
+    background-gradient-end: rgba(205, 120, 24, 0.28);
+    border: 1px solid rgba(255, 232, 175, 0.58);
+    border-radius: 999px;
+    padding: 9px;
+    color: #fffaf0;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.48);
+}
+.di-bubble-play:hover,
+.di-bubble-play:focus {
+    background-gradient-start: rgba(255, 220, 130, 0.62);
+    background-gradient-end: rgba(224, 140, 38, 0.38);
+}
+
+.di-bottom-btn {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 245, 225, 0.16);
+    background-gradient-end: rgba(255, 230, 190, 0.05);
+    border: 1px solid rgba(255, 236, 200, 0.24);
+    border-radius: 999px;
+    padding: 5px 10px;
+    font-size: 11px;
+    color: #fff2d6;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.26);
+}
+.di-bottom-btn:hover,
+.di-bottom-btn:focus {
+    background-gradient-start: rgba(255, 215, 130, 0.32);
+    background-gradient-end: rgba(232, 156, 56, 0.14);
+    border-color: rgba(255, 226, 160, 0.52);
+}
+.di-bottom-btn-row { spacing: 5px; }
+
+.di-cover-frame {
+    border-radius: 12px;
+    border: 1px solid rgba(255, 240, 210, 0.28);
+    background-color: rgba(0, 0, 0, 0.22);
+    padding: 3px;
+}
+
+/* --- Metrik sistem gelembung kaca (tab Sietch) --- */
+.di-stat-bubble {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 245, 225, 0.15);
+    background-gradient-end: rgba(255, 230, 190, 0.05);
+    border: 1px solid rgba(255, 236, 200, 0.24);
+    border-radius: 18px;
+    padding: 7px 12px;
+    min-width: 82px;
+    spacing: 2px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+.di-stat-val {
+    font-weight: bold;
+    font-size: 15px;
+    color: #fff5df;
+}
+.di-quote {
+    font-style: italic;
+    font-size: 11px;
+    color: #f0d098;
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 200, 100, 0.14);
+    background-gradient-end: rgba(255, 180, 70, 0.05);
+    border: 1px solid rgba(255, 215, 130, 0.24);
+    border-radius: 16px;
+    padding: 6px 12px;
+    max-width: 356px;
+}
+.di-quote:hover {
+    background-gradient-start: rgba(255, 210, 120, 0.24);
+    background-gradient-end: rgba(255, 180, 70, 0.10);
+}
+
+/* --- Wave, progress bar, second bubble, particles --- */
+.di-bar {
+    width: 3px;
+    height: 14px;
+    background-color: #f5b041;
+    border-radius: 2px;
+}
+.di-bar-ibad { background-color: #5eead4; }
+.di-bubble {
+    padding: 5px 11px;
+    font-weight: bold;
+    font-size: 12px;
+}
+.di-track {
+    width: 90px;
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.16);
+    border-radius: 3px;
+}
+.di-fill {
+    background-color: #ffb703;
+    border-radius: 3px;
+}
+.dynamic-island.low .di-fill { background-color: #ff5b42; }
+
+.di-grain { width: 2px; height: 2px; background-color: #f0d5a0; border-radius: 1px; }
+.di-spice { width: 3px; height: 3px; background-color: #ffb703; border-radius: 2px; }
+.di-ibad-spark { width: 3px; height: 3px; background-color: #70f3ff; border-radius: 2px; }
+.di-storm-streak { width: 8px; height: 2px; background-color: #ff6b35; border-radius: 1px; }
+.di-water-drop { width: 3px; height: 4px; background-color: #38bdf8; border-radius: 2px; }
+
+.di-scene { width: 58px; height: 58px; }
+.di-history { spacing: 5px; }
+.di-notif {
+    width: 356px;
+    border-radius: 16px;
+    padding: 7px 12px;
+}
+.di-slider {
+    width: 218px;
+    -barlevel-active-background-color: #ffb703;
+}
+.di-mic {
+    width: 9px;
+    height: 9px;
+    border-radius: 5px;
+    background-color: #ff9f0a;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+/* === Efek Heboh Dune meluap keluar poni (non-blocking overlay) === */
+.di-dune-canvas {
+    background-color: transparent;
+}
+.di-fx-sand {
+    width: 3px;
+    height: 3px;
+    border-radius: 2px;
+    background-color: #f5ddb0;
+}
+.di-fx-spice {
+    width: 4px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: #ffb703;
+    box-shadow: 0 0 8px rgba(255, 183, 3, 0.9);
+}
+.di-fx-ibad {
+    width: 4px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: #70f3ff;
+    box-shadow: 0 0 9px rgba(112, 243, 255, 0.95);
+}
+.di-fx-water {
+    width: 3px;
+    height: 6px;
+    border-radius: 2px;
+    background-color: #38bdf8;
+    box-shadow: 0 0 6px rgba(56, 189, 248, 0.85);
+}
+.di-fx-streak {
+    width: 24px;
+    height: 2px;
+    border-radius: 1px;
+    background-color: rgba(255, 120, 48, 0.92);
+    box-shadow: 0 0 8px rgba(255, 90, 28, 0.75);
+}
+.di-fx-streak-sand {
+    width: 18px;
+    height: 2px;
+    border-radius: 1px;
+    background-color: rgba(245, 215, 155, 0.85);
+}
+.di-fx-bolt {
+    width: 3px;
+    height: 44px;
+    border-radius: 2px;
+    background-color: #e6fcff;
+    box-shadow: 0 0 12px rgba(90, 232, 255, 0.98);
+}
+.di-fx-ring {
+    border: 2px solid rgba(255, 195, 55, 0.9);
+    border-radius: 999px;
+    box-shadow: 0 0 16px rgba(255, 183, 3, 0.65);
+}
+.di-fx-ring-ibad {
+    border: 2px solid rgba(105, 240, 255, 0.92);
+    border-radius: 999px;
+    box-shadow: 0 0 18px rgba(0, 180, 216, 0.72);
+}
+
+/* === Tema: Liquid Glass (iPhone Bening / Frosted Pearl) === */
+.dynamic-island.glass {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(92, 102, 120, 0.58);
+    background-gradient-end: rgba(24, 28, 36, 0.74);
+    color: #f8fafc;
+    border-color: rgba(255, 255, 255, 0.46);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.42);
+}
+.dynamic-island.glass:hover {
+    border-color: rgba(255, 255, 255, 0.70);
+    box-shadow: 0 12px 34px rgba(180, 215, 255, 0.25);
+}
+.dynamic-island.glass .di-glass-caustic {
+    background-gradient-start: rgba(210, 235, 255, 0.0);
+    background-gradient-end: rgba(210, 235, 255, 0.16);
+}
+.dynamic-island.glass .di-status-dot {
+    background-color: #34d399;
+    box-shadow: 0 0 6px rgba(52, 211, 153, 0.85);
+}
+.dynamic-island.glass .di-dim,
+.dynamic-island.glass .di-mini { color: rgba(241, 245, 249, 0.76); }
+.dynamic-island.glass .di-timer-big { color: #ffffff; }
+.dynamic-island.glass .di-glass-card,
+.dynamic-island.glass .di-tabs-wrap,
+.dynamic-island.glass .di-bottom-bar,
+.dynamic-island.glass .di-stat-bubble {
+    background-gradient-start: rgba(255, 255, 255, 0.16);
+    background-gradient-end: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.28);
+}
+.dynamic-island.glass .di-bubble-icon-btn {
+    background-gradient-start: rgba(255, 255, 255, 0.24);
+    background-gradient-end: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.36);
+    color: #ffffff;
+}
+.dynamic-island.glass .di-bubble-icon-btn:hover,
+.dynamic-island.glass .di-bubble-icon-btn:focus,
+.dynamic-island.glass .di-button:hover,
+.dynamic-island.glass .di-button:focus,
+.dynamic-island.glass .di-bottom-btn:hover,
+.dynamic-island.glass .di-bottom-btn:focus {
+    background-gradient-start: rgba(255, 255, 255, 0.36);
+    background-gradient-end: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.62);
+}
+.dynamic-island.glass .di-button,
+.dynamic-island.glass .di-bottom-btn {
+    background-gradient-start: rgba(255, 255, 255, 0.22);
+    background-gradient-end: rgba(255, 255, 255, 0.07);
+    border-color: rgba(255, 255, 255, 0.34);
+    color: #ffffff;
+}
+.dynamic-island.glass .di-tab-btn { color: rgba(255, 255, 255, 0.78); }
+.dynamic-island.glass .di-tab-btn.di-tab-active,
+.dynamic-island.glass .di-bottom-btn.di-tab-active,
+.dynamic-island.glass .di-tab-active {
+    background-gradient-start: rgba(255, 255, 255, 0.46);
+    background-gradient-end: rgba(255, 255, 255, 0.22);
+    border-color: rgba(255, 255, 255, 0.72);
+    color: #ffffff;
+}
+.dynamic-island.glass .di-bubble-play {
+    background-gradient-start: rgba(255, 255, 255, 0.44);
+    background-gradient-end: rgba(200, 225, 255, 0.22);
+    border-color: rgba(255, 255, 255, 0.62);
+}
+.dynamic-island.glass .di-bar,
+.dynamic-island.glass .di-fill { background-color: #ffffff; }
+.dynamic-island.glass .di-bar-ibad { background-color: #7dd3fc; }
+.dynamic-island.glass .di-slider { -barlevel-active-background-color: #ffffff; }
+.dynamic-island.glass .di-quote {
+    color: #f1f5f9;
+    background-gradient-start: rgba(255, 255, 255, 0.16);
+    background-gradient-end: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.26);
+}
+
+/* === Tema: Eyes of Ibad Glass (Biru Melange) === */
+.dynamic-island.ibad {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(14, 58, 92, 0.74);
+    background-gradient-end: rgba(6, 18, 32, 0.86);
+    color: #e0f9ff;
+    border-color: rgba(100, 232, 255, 0.48);
+}
+.dynamic-island.ibad:hover {
+    border-color: rgba(125, 240, 255, 0.72);
+    box-shadow: 0 10px 30px rgba(0, 180, 216, 0.36);
+}
+.dynamic-island.ibad .di-glass-caustic {
+    background-gradient-start: rgba(0, 210, 255, 0.0);
+    background-gradient-end: rgba(0, 210, 255, 0.20);
+}
+.dynamic-island.ibad .di-status-dot {
+    background-color: #38e8ff;
+    box-shadow: 0 0 6px rgba(56, 232, 255, 0.9);
+}
+.dynamic-island.ibad .di-dim,
+.dynamic-island.ibad .di-mini { color: #8ad8ec; }
+.dynamic-island.ibad .di-timer-big { color: #70f3ff; }
+.dynamic-island.ibad .di-glass-card,
+.dynamic-island.ibad .di-tabs-wrap,
+.dynamic-island.ibad .di-bottom-bar,
+.dynamic-island.ibad .di-stat-bubble {
+    background-gradient-start: rgba(80, 220, 255, 0.15);
+    background-gradient-end: rgba(0, 120, 180, 0.05);
+    border-color: rgba(110, 232, 255, 0.28);
+}
+.dynamic-island.ibad .di-bubble-icon-btn {
+    background-gradient-start: rgba(100, 230, 255, 0.22);
+    background-gradient-end: rgba(0, 150, 200, 0.08);
+    border-color: rgba(120, 235, 255, 0.34);
+    color: #e0f9ff;
+}
+.dynamic-island.ibad .di-bubble-icon-btn:hover,
+.dynamic-island.ibad .di-bubble-icon-btn:focus,
+.dynamic-island.ibad .di-button:hover,
+.dynamic-island.ibad .di-button:focus,
+.dynamic-island.ibad .di-bottom-btn:hover,
+.dynamic-island.ibad .di-bottom-btn:focus {
+    background-gradient-start: rgba(90, 230, 255, 0.38);
+    background-gradient-end: rgba(0, 150, 210, 0.16);
+    border-color: rgba(145, 242, 255, 0.65);
+}
+.dynamic-island.ibad .di-button,
+.dynamic-island.ibad .di-bottom-btn {
+    background-gradient-start: rgba(100, 230, 255, 0.20);
+    background-gradient-end: rgba(0, 160, 210, 0.07);
+    border-color: rgba(115, 232, 255, 0.30);
+    color: #e0f9ff;
+}
+.dynamic-island.ibad .di-tab-btn { color: #9de2f5; }
+.dynamic-island.ibad .di-tab-btn.di-tab-active,
+.dynamic-island.ibad .di-bottom-btn.di-tab-active,
+.dynamic-island.ibad .di-tab-active {
+    background-gradient-start: rgba(56, 210, 250, 0.52);
+    background-gradient-end: rgba(0, 119, 182, 0.36);
+    border-color: rgba(140, 242, 255, 0.72);
+    color: #ffffff;
+}
+.dynamic-island.ibad .di-bubble-play {
+    background-gradient-start: rgba(56, 220, 255, 0.48);
+    background-gradient-end: rgba(0, 119, 182, 0.30);
+    border-color: rgba(145, 242, 255, 0.62);
+}
+.dynamic-island.ibad .di-bar,
+.dynamic-island.ibad .di-fill { background-color: #38d9f5; }
+.dynamic-island.ibad .di-slider { -barlevel-active-background-color: #38d9f5; }
+.dynamic-island.ibad .di-quote {
+    color: #9ff5ff;
+    background-gradient-start: rgba(0, 195, 235, 0.16);
+    background-gradient-end: rgba(0, 120, 175, 0.06);
+    border-color: rgba(100, 230, 255, 0.28);
+}
+
+/* === Tema: Caladan Glass (Atreides) === */
+.dynamic-island.caladan {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(18, 62, 58, 0.74);
+    background-gradient-end: rgba(8, 22, 21, 0.86);
+    color: #e4f7f2;
+    border-color: rgba(108, 224, 204, 0.44);
+}
+.dynamic-island.caladan:hover {
+    border-color: rgba(130, 240, 220, 0.68);
+    box-shadow: 0 10px 30px rgba(56, 178, 172, 0.34);
+}
+.dynamic-island.caladan .di-glass-caustic {
+    background-gradient-start: rgba(79, 209, 197, 0.0);
+    background-gradient-end: rgba(79, 209, 197, 0.18);
+}
+.dynamic-island.caladan .di-status-dot {
+    background-color: #4fd1c5;
+    box-shadow: 0 0 6px rgba(79, 209, 197, 0.9);
+}
+.dynamic-island.caladan .di-dim,
+.dynamic-island.caladan .di-mini { color: #8ecfc4; }
+.dynamic-island.caladan .di-timer-big { color: #7ef0e3; }
+.dynamic-island.caladan .di-glass-card,
+.dynamic-island.caladan .di-tabs-wrap,
+.dynamic-island.caladan .di-bottom-bar,
+.dynamic-island.caladan .di-stat-bubble {
+    background-gradient-start: rgba(95, 225, 208, 0.14);
+    background-gradient-end: rgba(44, 122, 107, 0.06);
+    border-color: rgba(115, 230, 212, 0.26);
+}
+.dynamic-island.caladan .di-bubble-icon-btn {
+    background-gradient-start: rgba(105, 230, 212, 0.22);
+    background-gradient-end: rgba(44, 122, 107, 0.08);
+    border-color: rgba(125, 235, 218, 0.32);
+    color: #e4f7f2;
+}
+.dynamic-island.caladan .di-bubble-icon-btn:hover,
+.dynamic-island.caladan .di-bubble-icon-btn:focus,
+.dynamic-island.caladan .di-button:hover,
+.dynamic-island.caladan .di-button:focus,
+.dynamic-island.caladan .di-bottom-btn:hover,
+.dynamic-island.caladan .di-bottom-btn:focus {
+    background-gradient-start: rgba(95, 228, 210, 0.36);
+    background-gradient-end: rgba(44, 140, 124, 0.16);
+    border-color: rgba(145, 242, 226, 0.62);
+}
+.dynamic-island.caladan .di-button,
+.dynamic-island.caladan .di-bottom-btn {
+    background-gradient-start: rgba(105, 230, 212, 0.19);
+    background-gradient-end: rgba(44, 122, 107, 0.08);
+    border-color: rgba(118, 230, 212, 0.28);
+    color: #e4f7f2;
+}
+.dynamic-island.caladan .di-tab-btn { color: #9cd4ca; }
+.dynamic-island.caladan .di-tab-btn.di-tab-active,
+.dynamic-island.caladan .di-bottom-btn.di-tab-active,
+.dynamic-island.caladan .di-tab-active {
+    background-gradient-start: rgba(79, 209, 197, 0.50);
+    background-gradient-end: rgba(34, 112, 98, 0.34);
+    border-color: rgba(140, 240, 225, 0.68);
+    color: #ffffff;
+}
+.dynamic-island.caladan .di-bubble-play {
+    background-gradient-start: rgba(79, 209, 197, 0.46);
+    background-gradient-end: rgba(34, 112, 98, 0.28);
+    border-color: rgba(140, 240, 225, 0.58);
+}
+.dynamic-island.caladan .di-bar,
+.dynamic-island.caladan .di-fill { background-color: #4fd1c5; }
+.dynamic-island.caladan .di-slider { -barlevel-active-background-color: #4fd1c5; }
+.dynamic-island.caladan .di-quote {
+    color: #9ff2e8;
+    background-gradient-start: rgba(56, 178, 172, 0.16);
+    background-gradient-end: rgba(30, 100, 95, 0.06);
+    border-color: rgba(110, 225, 210, 0.26);
+}
+
+/* === Tema: Giedi Prime Glass (Obsidian Harkonnen) === */
+.dynamic-island.harkonnen {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(44, 44, 48, 0.72);
+    background-gradient-end: rgba(8, 8, 10, 0.86);
+    color: #f5f5f7;
+    border-color: rgba(255, 255, 255, 0.30);
+}
+.dynamic-island.harkonnen:hover {
+    border-color: rgba(255, 255, 255, 0.56);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.16);
+}
+.dynamic-island.harkonnen .di-glass-caustic {
+    background-gradient-start: rgba(255, 255, 255, 0.0);
+    background-gradient-end: rgba(255, 255, 255, 0.10);
+}
+.dynamic-island.harkonnen .di-status-dot {
+    background-color: #ff453a;
+    box-shadow: 0 0 6px rgba(255, 69, 58, 0.9);
+}
+.dynamic-island.harkonnen .di-dim,
+.dynamic-island.harkonnen .di-mini { color: #b5b5bc; }
+.dynamic-island.harkonnen .di-timer-big { color: #ffffff; }
+.dynamic-island.harkonnen .di-glass-card,
+.dynamic-island.harkonnen .di-tabs-wrap,
+.dynamic-island.harkonnen .di-bottom-bar,
+.dynamic-island.harkonnen .di-stat-bubble {
+    background-gradient-start: rgba(255, 255, 255, 0.12);
+    background-gradient-end: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.22);
+}
+.dynamic-island.harkonnen .di-bubble-icon-btn {
+    background-gradient-start: rgba(255, 255, 255, 0.18);
+    background-gradient-end: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.28);
+    color: #f5f5f7;
+}
+.dynamic-island.harkonnen .di-bubble-icon-btn:hover,
+.dynamic-island.harkonnen .di-bubble-icon-btn:focus,
+.dynamic-island.harkonnen .di-button:hover,
+.dynamic-island.harkonnen .di-button:focus,
+.dynamic-island.harkonnen .di-bottom-btn:hover,
+.dynamic-island.harkonnen .di-bottom-btn:focus {
+    background-gradient-start: rgba(255, 255, 255, 0.30);
+    background-gradient-end: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.54);
+}
+.dynamic-island.harkonnen .di-button,
+.dynamic-island.harkonnen .di-bottom-btn {
+    background-gradient-start: rgba(255, 255, 255, 0.16);
+    background-gradient-end: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.24);
+    color: #f5f5f7;
+}
+.dynamic-island.harkonnen .di-tab-btn { color: #c7c7cc; }
+.dynamic-island.harkonnen .di-tab-btn.di-tab-active,
+.dynamic-island.harkonnen .di-bottom-btn.di-tab-active,
+.dynamic-island.harkonnen .di-tab-active {
+    background-gradient-start: rgba(255, 255, 255, 0.36);
+    background-gradient-end: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.58);
+    color: #ffffff;
+}
+.dynamic-island.harkonnen .di-bubble-play {
+    background-gradient-start: rgba(255, 255, 255, 0.34);
+    background-gradient-end: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.48);
+}
+.dynamic-island.harkonnen .di-bar,
+.dynamic-island.harkonnen .di-fill { background-color: #f5f5f7; }
+.dynamic-island.harkonnen .di-slider { -barlevel-active-background-color: #f5f5f7; }
+.dynamic-island.harkonnen .di-quote {
+    color: #e5e5ea;
+    background-gradient-start: rgba(255, 255, 255, 0.12);
+    background-gradient-end: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.20);
+}
